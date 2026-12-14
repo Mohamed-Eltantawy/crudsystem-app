@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Applications/MAMP/bin/php/php8.4.1/bin/php",
+            "args": [
+                "/Users/mohamedeltantawy/crudsystem-app/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
